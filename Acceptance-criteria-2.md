@@ -1,4 +1,4 @@
-Scenario 1:
+# **Scenario 1:**
 
 Given Some Steps here
 
@@ -10,7 +10,8 @@ Then
 
 And
 
-Scenario 2:
+
+# **Scenario 2:**
 
 Given Some Steps here
 
