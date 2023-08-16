@@ -1,4 +1,4 @@
-Scenario: Generate a Report with modified product template and pdf data file
+# Scenario: Generate a Report with modified product template and pdf data file
 
 1. Retrieve a list of all product templates.
 2. Choose and download a product template locally.
