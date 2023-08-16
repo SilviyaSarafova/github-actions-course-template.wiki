@@ -1,7 +1,7 @@
 Scenario 1:
 
 Given Some Steps here
-When
+/p When
 And
 Then
 And
